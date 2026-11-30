@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatih Yilmaz - CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cv-print.css">
+</head>
+<body>
+    <div class="toolbar"><button onclick="window.print()">Save as PDF</button></div>
+
+    <main class="page">
+        <header class="cv-header">
+            <div class="id">
+                <h1>FATIH YILMAZ</h1>
+                <div class="role">Backend Software Developer · Microservices &amp; System Integration</div>
+                <div class="contact">
+                    <span><a href="mailto:fatih961648@gmail.com">fatih961648@gmail.com</a></span>
+                    <span><a href="tel:+905435056548">+90 543 505 65 48</a></span>
+                    <span>Ankara, Türkiye</span>
+                    <span><a href="https://github.com/RabaxVIII">github.com/RabaxVIII</a></span>
+                    <span><a href="https://www.linkedin.com/in/fatihyilmaz28/">linkedin.com/in/fatihyilmaz28</a></span>
+                </div>
+            </div>
+            <img src="cv-photo.jpg" alt="Fatih Yilmaz">
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p class="summary">
+                Computer Engineer with 5+ years of experience in banking and digital services, focused on enterprise backend
+                systems and <b>microservices architecture</b>. Took part in rebuilding a critical banking fraud backend from
+                scratch as microservices while preserving identical business rules, and in integrating newly built
+                applications with legacy systems through APIs and continuous data transfer as part of a modernization
+                program. Builds distributed systems with C#&nbsp;/&nbsp;.NET and Java&nbsp;/&nbsp;Spring&nbsp;Boot using Kafka, RabbitMQ, Redis
+                and Kubernetes.
+            </p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">TOM DIGITAL</span>
+                    <span class="date">May 2023 – Present</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Senior Software Developer</span>
+                    <span class="date">Feb 2025 – Present</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Software Developer</span>
+                    <span class="date">May 2023 – Feb 2025</span>
+                </div>
+                <div class="tech"><b>Technologies:</b> C#, .NET, Java, Spring Boot, REST API, scheduled jobs, multiple databases, React</div>
+                <ul>
+                    <li>Developed <b>integration APIs</b> that give newly built applications reliable, fast access to legacy systems as part of a modernization program.</li>
+                    <li>Built scheduled jobs that <b>continuously migrate</b> legacy data into different databases with field-level mapping.</li>
+                    <li>Worked on fraud detection system architecture and optimization; validated external APIs with endpoint testing.</li>
+                    <li>Mentor junior developers on best practices and system design.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">EMLAK KATILIM BANK</span>
+                    <span class="date">Jul 2021 – May 2023</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Assistant Software Specialist</span>
+                    <span class="date">Aug 2022 – May 2023</span>
+                </div>
+                <div class="tech"><b>Technologies:</b> C#, .NET, WPF, Java, Spring Boot, Hibernate, MSSQL</div>
+                <ul>
+                    <li>Took part in rebuilding the existing <b>fraud backend</b> from scratch as <b>microservices</b>, ensuring the new system behaves identically to the legacy one under the same business rules (Spring Boot, Hibernate).</li>
+                    <li>Contributed to backend development of the identity management center project.</li>
+                    <li>Worked on system integration and validation across Fraud, ERP and CRM platforms.</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Software Developer (Outsourced – Turkgen)</span>
+                    <span class="date">Sep 2021 – Aug 2022</span>
+                </div>
+                <ul>
+                    <li>Enterprise application development, backend services and integration testing (C#, .NET).</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Enterprise Architecture Intern</span>
+                    <span class="date">Jul 2021 – Sep 2021</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <dl class="skills">
+                <dt>Architecture</dt>
+                <dd><span class="chip">Microservices</span><span class="chip">REST API Design</span><span class="chip">System Integration</span><span class="chip">Legacy Modernization</span><span class="chip">Data Migration / Mapping</span></dd>
+                <dt>Languages</dt>
+                <dd>C# / .NET, Java / Spring Boot, Hibernate</dd>
+                <dt>Distributed Systems</dt>
+                <dd>Kafka, RabbitMQ, Redis, gRPC, GraphQL</dd>
+                <dt>Databases</dt>
+                <dd>MSSQL, PostgreSQL, MySQL</dd>
+                <dt>DevOps &amp; Monitoring</dt>
+                <dd>Docker, Kubernetes, Jenkins, SonarQube, Grafana, Azure, Git</dd>
+                <dt>Other</dt>
+                <dd>JavaScript (React, Vue), Python</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="cols">
+                <div class="entry" style="grid-column:1/-1"><b>DealBreaker – Multiplayer Card Game</b> <span class="sub">– C#, Unity, TCP/UDP</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/Fraud-BackEnd">Fraud Engine – Back-End</a></b> <span class="sub">– Java, Spring Boot</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CiftlikBankProje">Bank Web User Interface</a></b> <span class="sub">– Java, JSF, JavaScript</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/EyeTracker">Eye-Controlled Screen Navigation</a></b> <span class="sub">– Python</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CryptoOptimizer-Public">Crypto Optimizer</a></b> <span class="sub">– Python, Optuna</span></div>
+            </div>
+        </section>
+
+        <div class="cols">
+            <section>
+                <h2>Education &amp; Certifications</h2>
+                <div class="entry"><b>Istanbul University</b> – B.Sc. Computer Engineering</div>
+                <div class="entry"><b>Bt Saha</b> – Spring Boot Training</div>
+                <div class="entry"><b>BTK Academy</b> – Java (Certificate), SQL</div>
+            </section>
+            <section>
+                <h2>Languages</h2>
+                <div class="entry"><b>Turkish</b> – Native</div>
+                <div class="entry"><b>English</b> – B2 (Upper-Intermediate)</div>
+                <div class="entry"><b>German</b> – A1 (Beginner)</div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

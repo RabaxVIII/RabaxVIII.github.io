@@ -1,0 +1,171 @@
+/* Ortak A4 CV stili — cv-java.html, cv-csharp.html vb. kullanır.
+   PDF almak için: Ctrl+P → Hedef: "PDF olarak kaydet" → Kenar boşlukları: Yok/Varsayılan → "Arka plan grafikleri" açık. */
+
+:root {
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --accent: #1e40af;
+    --accent-soft: #e8eefc;
+    --rule: #d1d9ec;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@page { size: A4; margin: 0; }
+
+html { background: #e5e7eb; }
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    font-size: 9.2pt;
+    line-height: 1.36;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Sayfa ---------- */
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    padding: 10mm 13mm 7mm;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, .12);
+}
+
+/* ---------- Başlık ---------- */
+.cv-header {
+    display: flex;
+    align-items: center;
+    gap: 6mm;
+    padding-bottom: 3mm;
+    border-bottom: 2.5px solid var(--accent);
+}
+.cv-header .id { flex: 1; }
+.cv-header h1 {
+    font-size: 21pt;
+    font-weight: 700;
+    letter-spacing: .5px;
+    line-height: 1.1;
+}
+.cv-header .role {
+    font-size: 11.5pt;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 1mm 0 1.8mm;
+}
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1mm 3.6mm;
+    font-size: 8.3pt;
+    color: var(--muted);
+}
+.contact span b { color: var(--ink); font-weight: 600; }
+.cv-header img {
+    width: 24mm;
+    height: 29mm;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1.5px solid var(--rule);
+}
+
+/* ---------- Bölümler ---------- */
+section { margin-top: 3.2mm; }
+h2 {
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--accent);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1mm;
+    margin-bottom: 1.6mm;
+}
+.summary { text-align: justify; }
+
+/* ---------- Deneyim ---------- */
+.job { margin-bottom: 2.2mm; break-inside: avoid; }
+.job:last-child { margin-bottom: 0; }
+.job-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4mm;
+}
+.company { font-size: 10.4pt; font-weight: 700; }
+.date { font-size: 8.6pt; color: var(--muted); white-space: nowrap; }
+.title { font-weight: 600; color: var(--accent); font-size: 9.4pt; }
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4mm;
+}
+.tech {
+    font-size: 8.4pt;
+    color: var(--muted);
+    margin: .3mm 0 .5mm;
+}
+.tech b { color: var(--ink); font-weight: 600; }
+ul { padding-left: 4.2mm; }
+li { margin: .2mm 0; }
+li::marker { color: var(--accent); }
+
+/* ---------- Yetkinlikler ---------- */
+.skills {
+    display: grid;
+    grid-template-columns: 34mm 1fr;
+    gap: .6mm 4mm;
+}
+.skills dt { font-weight: 600; }
+.skills dd { color: var(--ink); }
+.chip {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+    border-radius: 3px;
+    padding: 0 1.6mm;
+    margin: 0 .6mm .6mm 0;
+}
+
+/* ---------- Alt kısım: iki sütun ---------- */
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+.entry { margin-bottom: .8mm; }
+.entry b { font-weight: 600; }
+.entry .sub { color: var(--muted); font-size: 8.6pt; }
+
+/* ---------- Ekran: PDF butonu ---------- */
+.toolbar {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+}
+.toolbar button {
+    font: 600 13px "Inter", sans-serif;
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+}
+
+@media screen and (max-width: 820px) {
+    .page { width: 100%; min-height: 0; margin: 0; padding: 16px; box-shadow: none; }
+    .cv-header { flex-direction: column-reverse; align-items: flex-start; }
+    .job-head, .title-row { flex-direction: column; gap: 0; }
+    .skills, .cols { grid-template-columns: 1fr; }
+    .toolbar { position: static; padding: 12px 16px 0; }
+}
+
+@media print {
+    html { background: #fff; }
+    .page { margin: 0; box-shadow: none; min-height: 0; }
+    .toolbar { display: none; }
+}

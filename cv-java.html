@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatih Yılmaz - CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cv-print.css">
+</head>
+<body>
+    <div class="toolbar"><button onclick="window.print()">PDF olarak kaydet</button></div>
+
+    <main class="page">
+        <header class="cv-header">
+            <div class="id">
+                <h1>FATİH YILMAZ</h1>
+                <div class="role">Backend Yazılım Geliştirici · Mikroservis &amp; Sistem Entegrasyonu</div>
+                <div class="contact">
+                    <span><a href="mailto:fatih961648@gmail.com">fatih961648@gmail.com</a></span>
+                    <span><a href="tel:+905435056548">+90 543 505 65 48</a></span>
+                    <span>Keçiören, Ankara</span>
+                    <span><a href="https://github.com/RabaxVIII">github.com/RabaxVIII</a></span>
+                    <span><a href="https://www.linkedin.com/in/fatihyilmaz28/">linkedin.com/in/fatihyilmaz28</a></span>
+                </div>
+            </div>
+            <img src="cv-photo.jpg" alt="Fatih Yılmaz">
+        </header>
+
+        <section>
+            <h2>Profesyonel Özet</h2>
+            <p class="summary">
+                Bankacılık ve dijital sektörde 5 yılı aşkın deneyime sahip Bilgisayar Mühendisi. Kurumsal backend
+                sistemleri ve <b>mikroservis mimarisi</b> üzerine çalışıyorum. Bankacılıkta kritik bir fraud backend'inin
+                aynı iş kurallarıyla çalışacak şekilde sıfırdan mikroservis mimarisine dönüştürülmesinde ve modernizasyon
+                kapsamında yeni uygulamaların eski sistemlerle API'ler ve sürekli veri aktarımı üzerinden entegre
+                edilmesinde görev aldım. C# / .NET ve Java / Spring Boot ile Kafka, RabbitMQ, Redis ve Kubernetes
+                kullanan dağıtık sistemler geliştiriyorum.
+            </p>
+        </section>
+
+        <section>
+            <h2>İş Deneyimi</h2>
+
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">TOM DIGITAL</span>
+                    <span class="date">May 2023 – Günümüz</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Kıdemli Yazılım Geliştirici</span>
+                    <span class="date">Şub 2025 – Günümüz</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Yazılım Geliştirici</span>
+                    <span class="date">May 2023 – Şub 2025</span>
+                </div>
+                <div class="tech"><b>Teknolojiler:</b> C#, .NET, Java, Spring Boot, REST API, zamanlanmış job'lar, çoklu veritabanı, React</div>
+                <ul>
+                    <li>Modernizasyon kapsamında geliştirilen yeni uygulamaların eski (legacy) sistemlere sağlıklı ve hızlı erişebilmesi için <b>entegrasyon API'leri</b> geliştirdim.</li>
+                    <li>Eski sistemlerdeki verilerin farklı veritabanlarına eşlenerek (mapping) <b>sürekli taşınmasını</b> sağlayan zamanlanmış veri aktarım job'ları geliştirdim.</li>
+                    <li>Fraud tespit sisteminin mimarisi ve optimizasyonunda görev aldım; harici API servislerini doğruladım ve uç nokta testleri yürüttüm.</li>
+                    <li>Junior geliştiricilere en iyi pratikler ve sistem tasarımı konularında mentorluk yapıyorum.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">EMLAK KATILIM BANKASI</span>
+                    <span class="date">Tem 2021 – May 2023</span>
+                </div>
+                <div class="title-row">
+                    <span class="title">Yazılım Uzman Yardımcısı</span>
+                    <span class="date">Ağu 2022 – May 2023</span>
+                </div>
+                <div class="tech"><b>Teknolojiler:</b> C#, .NET, WPF, Java, Spring Boot, Hibernate, MSSQL</div>
+                <ul>
+                    <li>Mevcut <b>fraud backend'inin</b> sıfırdan <b>mikroservis mimarisine</b> dönüştürülmesinde görev aldım; yeni yapının eski sistemle aynı iş kurallarıyla birebir çalışmasını sağladım (Spring Boot, Hibernate).</li>
+                    <li>Kimlik yönetim merkezi projesinin backend geliştirmelerine katkı sağladım.</li>
+                    <li>Fraud, ERP ve CRM platformlarında sistem entegrasyonu ve doğrulama süreçlerinde görev aldım.</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Yazılım Geliştirici (Outsource – Turkgen)</span>
+                    <span class="date">Eyl 2021 – Ağu 2022</span>
+                </div>
+                <ul>
+                    <li>Kurumsal uygulama geliştirme, backend servisleri ve entegrasyon testleri (C#, .NET).</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Kurumsal Mimari Stajyeri</span>
+                    <span class="date">Tem 2021 – Eyl 2021</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Teknik Yetkinlikler</h2>
+            <dl class="skills">
+                <dt>Mimari &amp; Tasarım</dt>
+                <dd><span class="chip">Mikroservis Mimarisi</span><span class="chip">REST API Tasarımı</span><span class="chip">Sistem Entegrasyonu</span><span class="chip">Legacy Modernizasyonu</span><span class="chip">Veri Aktarımı / Mapping</span></dd>
+                <dt>Diller &amp; Framework</dt>
+                <dd>C# / .NET, Java / Spring Boot, Hibernate</dd>
+                <dt>Dağıtık Sistemler</dt>
+                <dd>Kafka, RabbitMQ, Redis, gRPC, GraphQL</dd>
+                <dt>Veritabanı</dt>
+                <dd>MSSQL, PostgreSQL, MySQL</dd>
+                <dt>DevOps &amp; İzleme</dt>
+                <dd>Docker, Kubernetes, Jenkins, SonarQube, Grafana, Azure, Git</dd>
+                <dt>Diğer</dt>
+                <dd>JavaScript (React, Vue), Python</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Projeler</h2>
+            <div class="cols">
+                <div class="entry" style="grid-column:1/-1"><b>DealBreaker – Çok Oyunculu Kart Oyunu</b> <span class="sub">– C#, Unity, TCP/UDP</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/Fraud-BackEnd">Fraud Engine – Back-End</a></b> <span class="sub">– Java, Spring Boot</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CiftlikBankProje">Banka Web Kullanıcı Arayüzü</a></b> <span class="sub">– Java, JSF, JavaScript</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/EyeTracker">Göz Hareketiyle Ekran Kontrolü</a></b> <span class="sub">– Python</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CryptoOptimizer-Public">Crypto Optimizer</a></b> <span class="sub">– Python, Optuna</span></div>
+            </div>
+        </section>
+
+        <div class="cols">
+            <section>
+                <h2>Eğitim &amp; Sertifikalar</h2>
+                <div class="entry"><b>İstanbul Üniversitesi</b> – Bilgisayar Mühendisliği</div>
+                <div class="entry"><b>Bt Saha</b> – Spring Boot Eğitimi</div>
+                <div class="entry"><b>BTK Akademi</b> – Java (Sertifika), SQL</div>
+            </section>
+            <section>
+                <h2>Diller</h2>
+                <div class="entry"><b>İngilizce</b> – B2 (Orta-İleri)</div>
+                <div class="entry"><b>Almanca</b> – A1 (Başlangıç)</div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

@@ -3,464 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fatih Yılmaz - Profesyonel CV</title>
-    <style>
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #f5f5f5;
-            padding: 20px;
-        }
-
-        .cv-container {
-            background: white;
-            width: 210mm;
-            height: 297mm;
-            margin: 0 auto;
-            padding: 15mm;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            color: #333;
-            line-height: 1.5;
-        }
-
-        /* Header */
-        .header {
-            border-bottom: 3px solid #2c3e50;
-            padding-bottom: 10px;
-            margin-bottom: 12px;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-        }
-
-        .header-content {
-            flex: 1;
-            text-align: center;
-        }
-
-        .header-avatar {
-            width: 70px;
-            height: 90px;
-            flex-shrink: 0;
-            border-radius: 4px;
-            object-fit: cover;
-            border: 2px solid #2c3e50;
-            margin-left: auto;
-            margin-right: 0;
-        }
-
-        .header-text {
-            text-align: center;
-        }
-
-        .header-photo {
-            width: 80px;
-            height: 100px;
-            margin-left: 15px;
-            border-radius: 4px;
-            object-fit: cover;
-            border: 2px solid #2c3e50;
-        }
-
-        .header h1 {
-            font-size: 22px;
-            color: #2c3e50;
-            margin-bottom: 2px;
-        }
-
-        .header p {
-            font-size: 11px;
-            color: #7f8c8d;
-            margin-bottom: 0px;
-            margin-top: 0px;
-        }
-
-        .contact-info {
-            font-size: 10px;
-            color: #2c3e50;
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .contact-info span {
-            display: inline-block;
-        }
-
-        /* Sections */
-        .section {
-            margin-bottom: 10px;
-        }
-
-        .section-title {
-            font-size: 13px;
-            font-weight: bold;
-            color: white;
-            background-color: #2c3e50;
-            padding: 4px 8px;
-            margin-bottom: 6px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        /* Experience */
-        .experience-item {
-            margin-bottom: 8px;
-            padding-bottom: 6px;
-            border-bottom: 1px solid #ecf0f1;
-        }
-
-        .experience-item:last-child {
-            border-bottom: none;
-        }
-
-        .job-title {
-            font-weight: bold;
-            font-size: 11px;
-            color: #2c3e50;
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 2px;
-        }
-
-        .company {
-            font-size: 10px;
-            color: #34495e;
-            font-weight: 600;
-            margin-bottom: 1px;
-        }
-
-        .date {
-            font-size: 9px;
-            color: #95a5a6;
-        }
-
-        .exp-highlight {
-            font-size: 10px;
-            color: #16a085;
-            font-weight: 600;
-            margin: 2px 0;
-        }
-
-        .exp-description {
-            font-size: 10px;
-            color: #555;
-            margin: 2px 0;
-            line-height: 1.4;
-        }
-
-        /* Skills */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            font-size: 10px;
-        }
-
-        .skill-category {
-            padding: 4px;
-            background: #f8f9fa;
-            border-left: 3px solid #16a085;
-        }
-
-        .skill-category strong {
-            display: block;
-            color: #2c3e50;
-            margin-bottom: 2px;
-        }
-
-        .skill-category span {
-            color: #555;
-            font-size: 9px;
-        }
-
-        /* Projects */
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 6px;
-            font-size: 10px;
-        }
-
-        .project-item {
-            padding: 5px;
-            background: #f8f9fa;
-            border-left: 3px solid #2c3e50;
-            text-align: center;
-        }
-
-        .project-name {
-            font-weight: 600;
-            color: #2c3e50;
-            font-size: 9px;
-            margin-bottom: 3px;
-            line-height: 1.3;
-        }
-
-        .project-tech {
-            color: #16a085;
-            font-size: 8px;
-            font-weight: 600;
-        }
-
-        /* References */
-        .references-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            font-size: 10px;
-        }
-
-        .reference-item {
-            padding: 5px;
-            background: #f8f9fa;
-            border-left: 3px solid #2c3e50;
-        }
-
-        .reference-name {
-            font-weight: 600;
-            color: #2c3e50;
-            margin-bottom: 2px;
-        }
-
-        .reference-title {
-            font-size: 9px;
-            color: #34495e;
-            margin-bottom: 1px;
-        }
-
-        .reference-company {
-            font-size: 8px;
-            color: #7f8c8d;
-            margin-bottom: 2px;
-        }
-
-        .reference-phone {
-            color: #16a085;
-            font-size: 9px;
-            font-weight: 600;
-        }
-
-        /* Print Styles */
-        @media print {
-            * {
-                margin: 0;
-                padding: 0;
-            }
-
-            body {
-                background: white;
-                padding: 0;
-            }
-
-            .button-container {
-                display: none;
-            }
-
-            .cv-container {
-                width: 210mm;
-                height: 297mm;
-                margin: 0;
-                padding: 12mm;
-                box-shadow: none;
-                page-break-after: avoid;
-                page-break-inside: avoid;
-            }
-
-            .section {
-                page-break-inside: avoid;
-            }
-
-            .experience-item {
-                page-break-inside: avoid;
-            }
-
-            .header {
-                page-break-inside: avoid;
-            }
-
-            @page {
-                size: A4;
-                margin: 0;
-                padding: 0;
-            }
-        }
-
-        /* PDF Export Button */
-        .button-container {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .btn-pdf {
-            background-color: #2c3e50;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 14px;
-            font-weight: bold;
-            transition: background-color 0.3s;
-        }
-
-        .btn-pdf:hover {
-            background-color: #34495e;
-        }
-    </style>
+    <title>Fatih Yılmaz - CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cv-print.css">
 </head>
 <body>
-    <div class="button-container">
-        <button class="btn-pdf" onclick="generatePDF()">PDF'ye Aktar</button>
-    </div>
-    <div class="cv-container" id="cv">
-        <!-- Header -->
-        <div class="header">
-            <div class="header-content">
-                <div class="header-text">
-                    <h1>FATİH YILMAZ</h1>
-                    <p>Yazılım Geliştirici | Kurumsal Sistemler Uzmanı</p>
-                </div>
-                <div class="contact-info">
-                    <span>📧 fatih961648@gmail.com</span>
-                    <span>📱 +90 543 505 65 48</span>
-                    <span>💼 Ankara, Keçiören</span>
-                    <span>🔗 github.com/RabaxVIII</span>
+    <div class="toolbar"><button onclick="window.print()">PDF olarak kaydet</button></div>
+
+    <main class="page">
+        <header class="cv-header">
+            <div class="id">
+                <h1>FATİH YILMAZ</h1>
+                <div class="role">Kıdemli Yazılım Geliştirici · Kurumsal Backend Sistemleri</div>
+                <div class="contact">
+                    <span><a href="mailto:fatih961648@gmail.com">fatih961648@gmail.com</a></span>
+                    <span><a href="tel:+905435056548">+90 543 505 65 48</a></span>
+                    <span>Keçiören, Ankara</span>
+                    <span><a href="https://github.com/RabaxVIII">github.com/RabaxVIII</a></span>
+                    <span><a href="https://www.linkedin.com/in/fatihyilmaz28/">linkedin.com/in/fatihyilmaz28</a></span>
                 </div>
             </div>
-            <img src="photo3.jpg" alt="Profil Fotoğrafı" class="header-avatar">
-        </div>
+            <img src="cv-photo.jpg" alt="Fatih Yılmaz">
+        </header>
 
-        <!-- Professional Summary -->
-        <div class="section">
-            <div class="section-title">Profesyonel Özet</div>
-            <p style="font-size: 10px; color: #555; line-height: 1.4;">
-                Üretim ortamında kritik uygulamaları geliştirme ve yönetiminde 5+ yıl deneyimli Yazılım Geliştirici. Dolandırıcılık algılama ve altyapı yönetim sistemlerine uzmanlaşmış; BOA framework dönüşümleri kapsamında 2 kritik proje başarıyla hayata geçirmiş. Mikroservis mimarisi, asenkron işleme ve yüksek volume veri işlemede deneyimli. Kurumsal standartlara uygun ve hızlı çözümler geliştirmede başarılı.
+        <section>
+            <h2>Profesyonel Özet</h2>
+            <p class="summary">
+                Bankacılık ve dijital sektörde 5 yılı aşkın deneyime sahip Bilgisayar Mühendisi. Ağırlıklı olarak
+                <b>C# / .NET</b> ile BOA framework üzerinde, nesne yönelimli ve katmanlı mimaride kurumsal uygulamalar ve
+                fraud tespit sistemleri geliştiriyorum. <b>Java / Spring Boot</b> ile bir fraud backend'inin mikroservis
+                mimarisine dönüştürülmesinde ve yeni uygulamaların eski sistemlerle entegrasyonunda görev aldım. Kafka,
+                RabbitMQ, Redis, Docker ve Kubernetes ile çalışıyor, junior geliştiricilere mentorluk yapıyorum.
             </p>
-        </div>
+        </section>
 
-        <!-- Experience -->
-        <div class="section">
-            <div class="section-title">İş Deneyimi</div>
+        <section>
+            <h2>İş Deneyimi</h2>
 
-            <div class="experience-item">
-                <div class="job-title">
-                    <span>Kıdemli Yazılım Geliştirici</span>
-                    <span class="date">2023 - Günümüz</span>
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">TOM DIGITAL</span>
+                    <span class="date">May 2023 – Günümüz</span>
                 </div>
-                <div class="company">TOM DIGITAL</div>
-                <div class="exp-highlight">
-                    ✓ BOA ile altyapı yönetimi, Fraud sistemleri geliştirme ve uçtan uca test süreçleri yönetimi
+                <div class="title-row">
+                    <span class="title">Kıdemli Yazılım Geliştirici</span>
+                    <span class="date">Şub 2025 – Günümüz</span>
                 </div>
-                <div class="exp-description">
-                    Dolandırıcılık algılama ve önleme sistemini BOA framework ile geliştirdim. Yüksek performanslı C# API'lar tasarladım ve günlük 10M+ işlemi işleyen altyapıyı yönettim. Fraud algılama kapabilite ve işlem hızını belirgin şekilde iyileştirdim.
+                <div class="title-row">
+                    <span class="title">Yazılım Geliştirici</span>
+                    <span class="date">May 2023 – Şub 2025</span>
                 </div>
+                <div class="tech"><b>Teknolojiler:</b> C#, .NET, BOA, React, Java, Spring Boot, REST API</div>
+                <ul>
+                    <li>BOA framework ile altyapı uygulamaları ve <b>fraud tespit sistemi</b> geliştiriyorum; sistemin mimarisi ve optimizasyonunda görev alıyorum.</li>
+                    <li>Harici API servislerini doğruladım, uç nokta testleriyle sistemin güvenilirliğini ve güvenliğini artırdım.</li>
+                    <li>Modernizasyon kapsamında yeni uygulamaların eski sistemlere erişimi için <b>entegrasyon API'leri</b> ve verileri farklı veritabanlarına sürekli aktaran zamanlanmış job'lar geliştirdim (Spring Boot).</li>
+                    <li>Junior geliştiricilere en iyi pratikler ve sistem tasarımı konularında mentorluk yapıyorum.</li>
+                </ul>
             </div>
 
-            <div class="experience-item">
-                <div class="job-title">
-                    <span>Yazılım Geliştirici</span>
-                    <span class="date">2021 - 2023</span>
+            <div class="job">
+                <div class="job-head">
+                    <span class="company">EMLAK KATILIM BANKASI</span>
+                    <span class="date">Tem 2021 – May 2023</span>
                 </div>
-                <div class="company">EMLAK KATILIM BANKASI</div>
-                <div class="exp-highlight">
-                    ✓ BOA framework yapısında kurumsal uygulama geliştirmeleri
+                <div class="title-row">
+                    <span class="title">Yazılım Uzman Yardımcısı</span>
+                    <span class="date">Ağu 2022 – May 2023</span>
                 </div>
-                <div class="exp-description">
-                    Ödeme işlemlerinde fraud risk yönetim sistemi geliştirme ve optimizasyonuna katkı sağladım. BOA framework ile makine öğrenmesi entegre risk değerlendirme sistemi inşa ettim. Şüpheli işlem algılamasını yüksek doğrulukla sağladım. Fraud-bağlı ödeme kayıplarını önemli ölçüde azalttım.
+                <div class="tech"><b>Teknolojiler:</b> C#, .NET, WPF, BOA, MSSQL, Java, Spring Boot, Hibernate</div>
+                <ul>
+                    <li>BOA framework yapısında Fraud, ERP ve CRM platformlarının geliştirilmesi, entegrasyonu ve doğrulanmasında görev aldım.</li>
+                    <li>Mevcut fraud backend'inin sıfırdan <b>mikroservis mimarisine</b> dönüştürülmesinde, eski sistemle aynı iş kurallarıyla birebir çalışacak şekilde geliştirme yaptım (Spring Boot, Hibernate).</li>
+                    <li>Kimlik yönetim merkezi projesinin backend geliştirmelerine katkı sağladım.</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Yazılım Geliştirici (Outsource – Turkgen)</span>
+                    <span class="date">Eyl 2021 – Ağu 2022</span>
                 </div>
-            </div>
-        </div>
-
-        <!-- Key Competencies -->
-        <div class="section">
-            <div class="section-title">Temel Yetkinlikler</div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <strong>Framework & Architecture</strong>
-                    <span>BOA • Microservices • Spring Boot</span>
-                </div>
-                <div class="skill-category">
-                    <strong>Programlama Dilleri</strong>
-                    <span>C# • Java • Python</span>
-                </div>
-                <div class="skill-category">
-                    <strong>Domain Expertise</strong>
-                    <span>Fraud Detection  • Real-time Systems</span>
-                </div>
-                <div class="skill-category">
-                    <strong>DevOps & Tools</strong>
-                    <span>Docker • CI/CD • Git • Kafka</span>
+                <ul>
+                    <li>Kurumsal uygulama geliştirme, backend servisleri ve entegrasyon testleri (C#, .NET).</li>
+                </ul>
+                <div class="title-row" style="margin-top:1mm">
+                    <span class="title">Kurumsal Mimari Stajyeri</span>
+                    <span class="date">Tem 2021 – Eyl 2021</span>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Projects -->
-        <div class="section">
-            <div class="section-title">Projeler</div>
-            <div class="projects-grid">
-                <div class="project-item">
-                    <div class="project-name">Crypto Optimizer</div>
-                    <div class="project-tech">Python</div>
-                </div>
-                <div class="project-item">
-                    <div class="project-name">Fraud Engine</div>
-                    <div class="project-tech">Java Spring Boot</div>
-                </div>
-                <div class="project-item">
-                    <div class="project-name">Eye Control Of Screens</div>
-                    <div class="project-tech">Python</div>
-                </div>
-                <div class="project-item">
-                    <div class="project-name">Game News App</div>
-                    <div class="project-tech">Flutter-Dart</div>
-                </div>
-                <div class="project-item">
-                    <div class="project-name">Blog-CV Website</div>
-                    <div class="project-tech">Web</div>
-                </div>
+        <section>
+            <h2>Teknik Yetkinlikler</h2>
+            <dl class="skills">
+                <dt>Diller &amp; Framework</dt>
+                <dd><span class="chip">C# / .NET</span><span class="chip">ASP.NET</span><span class="chip">WPF</span><span class="chip">BOA</span><span class="chip">Java / Spring Boot</span><span class="chip">Hibernate</span></dd>
+                <dt>Mimari &amp; Tasarım</dt>
+                <dd>Nesne yönelimli programlama, katmanlı mimari, mikroservis, REST API, sistem entegrasyonu</dd>
+                <dt>Dağıtık Sistemler</dt>
+                <dd>Kafka, RabbitMQ, Redis, gRPC, GraphQL</dd>
+                <dt>Veritabanı</dt>
+                <dd>MSSQL, PostgreSQL, MySQL</dd>
+                <dt>DevOps &amp; İzleme</dt>
+                <dd>Docker, Kubernetes, Jenkins, SonarQube, Grafana, Azure, Git</dd>
+                <dt>Diğer</dt>
+                <dd>JavaScript (React, Vue, jQuery), Python, PHP (Laravel), Unity</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Projeler</h2>
+            <div class="cols">
+                <div class="entry" style="grid-column:1/-1"><b>DealBreaker – Çok Oyunculu Kart Oyunu</b> <span class="sub">– C#, Unity, TCP/UDP</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/Fraud-BackEnd">Fraud Engine – Back-End</a></b> <span class="sub">– Java, Spring Boot</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CiftlikBankProje">Banka Web Kullanıcı Arayüzü</a></b> <span class="sub">– Java, JSF, JavaScript</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/EyeTracker">Göz Hareketiyle Ekran Kontrolü</a></b> <span class="sub">– Python</span></div>
+                <div class="entry"><b><a href="https://github.com/RabaxVIII/CryptoOptimizer-Public">Crypto Optimizer</a></b> <span class="sub">– Python, Optuna</span></div>
             </div>
-        </div>
+        </section>
 
-        <!-- Education -->
-        <div class="section">
-            <div class="section-title">Eğitim</div>
-            <div class="experience-item">
-                <div class="job-title">
-                    <span>Lisans Derecesi, Bilgisayar Mühendisliği</span>
-                </div>
-            </div>
+        <div class="cols">
+            <section>
+                <h2>Eğitim &amp; Sertifikalar</h2>
+                <div class="entry"><b>İstanbul Üniversitesi</b> – Bilgisayar Mühendisliği</div>
+                <div class="entry"><b>Bt Saha</b> – Java / Spring Boot Eğitimi</div>
+                <div class="entry"><b>BTK Akademi</b> – Java (Sertifika), HTML5 (Sertifika), SQL</div>
+            </section>
+            <section>
+                <h2>Diller</h2>
+                <div class="entry"><b>İngilizce</b> – B2 (Orta-İleri)</div>
+                <div class="entry"><b>Almanca</b> – A1 (Başlangıç)</div>
+                <div class="entry sub">Referanslar talep üzerine iletilecektir.</div>
+            </section>
         </div>
-
-        <!-- References -->
-        <div class="section">
-            <div class="section-title">Referanslar</div>
-            <div class="references-grid">
-                <div class="reference-item">
-                    <div class="reference-name">Veysel Doğan</div>
-                    <div class="reference-title">Yazılım Mimarı</div>
-                    <div class="reference-company">TOM DIGITAL</div>
-                    <div class="reference-phone">05068553723</div>
-                </div>
-                <div class="reference-item">
-                    <div class="reference-name">Fatih Mert</div>
-                    <div class="reference-title">Ekip Lideri</div>
-                    <div class="reference-company">EMLAK KATILIM BANKASI</div>
-                    <div class="reference-phone">05343234531</div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function generatePDF() {
-            window.print();
-        }
-    </script>
+    </main>
 </body>
 </html>
